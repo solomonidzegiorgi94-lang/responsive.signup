@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: url(./Mobileground.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.card {
+  padding-left: 32px;
+  padding-right: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.phone {
+  display: none;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+input {
+  background-color: #c4c4c4;
+  border-radius: 3px;
+  border: none;
+  height: 30px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+input:focus {
+  outline: none;
+}
+
+.horizontal {
+  display: flex;
+  gap: 25px;
+  width: 100%;
+}
+
+.horizontal2 {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+h1 {
+  color: white;
+  font-family: "Roboto";
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-top: 0;
+  margin-bottom: 2px;
+}
+label {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+.birthdate {
+  color: white;
+  font-size: 19px;
+}
+.birthdiv {
+  width: 100%;
+}
+.policy {
+  font-size: 13px;
+  color: white;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+button {
+  width: 162px;
+  height: 46px;
+  color: white;
+  background-color: blue;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: green;
+}
+
+@media (min-width: 768px) {
+  body {
+    background-image: url(./Desktopground.png);
+    justify-content: space-around;
+    
+  }
+
+  .card {
+    width: 512px;
+    height: 620px;
+    background-color: rgb(6, 6, 6, 0.35);
+    border-radius: 11px;
+  padding: 23px 32px 32px 23px;
+  gap: 5px;
+
+  }
+
+  .phone {
+    display: block;
+  }
+}
+
+/* @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-image: url(./mobileground.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.card {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+.phone {
+  display: none;
+}
+.from-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input {
+  background-color: white;
+  border-radius: 3px;
+  border: none;
+  height: 30px;
+}
+.horizontal {
+  display: flex;
+  gap: 25px;
+}
+.horizontal2 {
+  display: flex;
+  gap: 12px;
+}
+h1 {
+  color: white;
+  font-family: "roboto";
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+@media (min-width: 768px) {
+  body {
+    background-image: url(./desktopground.png);
+    justify-content: center;
+  }
+  .card {
+    width: 512px;
+    height: 620px;
+    background-color: rgb(6, 6, 6, 0.35);
+
+    border-radius: 11px;
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .phone {
+    display: block;
+  }
+} */
